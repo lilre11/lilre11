@@ -18,7 +18,6 @@
 - 🎓 B.Sc. Computer Engineering, Bahçeşehir University, 2021 to 2026
 - 🏢 Software engineering intern at **Kumport** in summer 2025: built an internal chatbot with React, Flask and SQL Server, and deployed it to an Ubuntu server
 - 🩸 Lately building native tools in [Blood](https://github.com/anomalyco/blood), a new pre-alpha language: a charting app and a Docker client
-- 📱 Also developing **Eventiary**, a concert diary for iOS and Android (private for now)
 - 💬 Turkish (native), English (fluent), German and French (basic)
 
 ### What I'm working with
